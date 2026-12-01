@@ -29,7 +29,7 @@ env:
   # Last commit of example-app before commit signatures were introduced.
   # Only the commits after it are verified. Deliberately kept here and not in the
   # application repository, so that the latter cannot move the anchor.
-  TRUST_ANCHOR: 8e1685a0c48ce23285604c874adc93e7b5dfc2b9
+  TRUST_ANCHOR: cda2c10f816be86118a3d54fb9fcc186e2fc6af4
   # Key that GitHub uses to sign the merge commits of pull requests
   # (https://github.com/web-flow.gpg).
   WEB_FLOW_FINGERPRINT: 968479A1AFF927E37D1A566BB5690EEEBB952194
