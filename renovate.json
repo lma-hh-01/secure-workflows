@@ -14,7 +14,7 @@
   ],
   "packageRules": [
     {
-      "description": "The runner image stays fixed at ubuntu-24.04 so that build times remain comparable between the variants.",
+      "description": "The runner image stays fixed at ubuntu-24.04.",
       "matchDatasources": [
         "github-runners"
       ],
