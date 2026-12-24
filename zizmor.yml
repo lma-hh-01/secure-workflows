@@ -1,5 +1,11 @@
 # Configuration for zizmor (checks of GitHub workflows) from variant V3 on.
 rules:
+  adhoc-packages:
+    ignore:
+      # Renovate is installed without a lockfile. Its own version is pinned and
+      # "npm audit signatures" verifies the registry signatures of all installed
+      # packages. A lockfile of its own would be too much upkeep for a helper tool.
+      - renovate.yml
   unpinned-uses:
     config:
       policies:
